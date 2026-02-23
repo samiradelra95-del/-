@@ -1,0 +1,98 @@
+/* style.css */
+body {
+    background: radial-gradient(circle, #06402B 0%, #021a12 100%); /* أخضر ملكي داكن */
+    font-family: 'Amiri', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #f1c40f;
+}
+
+.ramadan-container {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 50px 50px 20px 20px;
+    border: 3px solid #d4af37; /* إطار ذهبي */
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+    text-align: center;
+    width: 320px;
+    position: relative;
+}
+
+.decoration {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #f1c40f;
+}
+
+h1 {
+    font-family: 'Reem Kufi', sans-serif;
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.dhikr-text {
+    font-size: 1.6rem;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+    border-bottom: 1px double #d4af37;
+    margin-bottom: 20px;
+}
+
+.counter-box {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #d4af37;
+    margin: 15px 0;
+}
+
+.gold-btn {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid #b38728;
+    background: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    color: #06402B;
+    font-weight: bold;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    transition: 0.2s;
+}
+
+.gold-btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.6);
+}
+
+.footer-controls {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.action-btn {
+    background: transparent;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Amiri', serif;
+}
+
+.action-btn.reset {
+    color: #e74c3c;
+    border-color: #e74c3c;
+}
+
+.action-btn:hover {
+    background: #d4af37;
+    color: #000;
+}
